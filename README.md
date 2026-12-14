@@ -14,10 +14,8 @@ This repository gathers my personal projects. Each one starts from a concrete qu
 **Languages**: French (native), English
 
 # 📊 Projects
+Nothing to show yet but coming soon ! :)
 
-I'm currently working on improving my SQL and doing end to end projects fully on my own.
-
-Nothing to show here yet but coming soon ! :)
 # 🎓 Background
 I graduated in **Marketing** but felt that something was lacking.. that something was how to handle data and what drives a data driven decision. So I decided to study **Business Data Analysis** !
 
