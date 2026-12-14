@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Kenzo 👋
+Junior Data Analyst based in Belgium. I turn raw data into dashboards and analyses that support decision-making.
 
-<!--
-**Kenzo-Di-Vincenzo/kenzo-di-vincenzo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+This repository gathers my personal projects. Each one starts from a concrete question, walks through the approach (cleaning, modelling, visualisation) and ends with quantified findings.
 
-Here are some ideas to get you started:
+# 🧰 Skills
+| Area | Tools |
+|---|---|
+| Visualisation & BI | Power BI (DAX, Power Query), Excel (Advanced formulas, pivot tables)|
+| Data | SQL, MS Fabric |
+| AI | Active Claude & Claude Code user |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
---> test
+
+**Languages**: French (native), English
+
+# 📊 Projects
+Work in progress. Each project will have its own page: context, data, method, results.
+
+Project	Question addressed	Tools	Link
+Coming soon			
+# 🎓 Background
+I studied **Marketing** but felt that something was lacking.. that something was how to handle data and what drives a data driven decision. So I decided to study **Business Data Analysis** !
+
+# 📫 Contact
+LinkedIn: https://www.linkedin.com/in/kenzo-di-vincenzo/
+
+**Currently open to Data Analyst / BI Analyst opportunities in Belgium.**
