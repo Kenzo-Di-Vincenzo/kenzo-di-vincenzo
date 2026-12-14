@@ -6,7 +6,7 @@ This repository gathers my personal projects. Each one starts from a concrete qu
 # 🧰 Skills
 | Area | Tools |
 |---|---|
-| Visualisation & BI | Power BI (DAX, Power Query), Excel (Advanced formulas, pivot tables)|
+| Visualisation & BI | Power BI (DAX, Power Query, Dashboards), Excel (Advanced formulas, pivot tables)|
 | Data | SQL, MS Fabric |
 | AI | Active Claude & Claude Code user |
 
